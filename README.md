@@ -92,23 +92,25 @@ i mainly ship over the weekends
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
+
 # 📊 GitHub Stats
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Salanuh77&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
 
-![](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Salanuh77&theme=github-dark-blue&hide_border=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&theme=github_dark&hide_border=true&layout=compact&langs_count=10)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Salanuh77&theme=github_dark&hide_border=true&layout=compact&langs_count=10)
 
 </div>
 
 ### 📈 Contribution Activity
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true&area=true)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Salanuh77&theme=github-compact&hide_border=true&area=true)
 
 ### 👁️ Profile Views
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=Salanuh77&color=blue&style=for-the-badge)
+
 
