@@ -1,6 +1,6 @@
 ## Sal Nuhin
 
-i mainly ship over the weekends
+i ship over the weekends
 
 # 💻 Tech Stack
 
@@ -107,7 +107,8 @@ i mainly ship over the weekends
 
 ### 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Salanuh77&theme=github-compact&hide_border=true&area=true)
+![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Salanuh77&theme=github-compact&hide_border=true&area=true)
+
 
 ### 👁️ Profile Views
 
