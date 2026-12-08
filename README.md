@@ -97,11 +97,11 @@ i ship over the weekends
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Salanuh77&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Salanuh77&theme=github_dark&hide_border=true&show_icons=true&include_all_commits=true&count_private=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Salanuh77&theme=github-dark-blue&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Salanuh77&theme=github_dark&hide_border=true&layout=compact&langs_count=10)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Salanuh77&theme=github_dark&hide_border=true&layout=compact&langs_count=10)
 
 </div>
 
